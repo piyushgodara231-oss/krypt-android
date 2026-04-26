@@ -1,0 +1,2 @@
+rootProject.name = "KRYPT"
+include ':app'
